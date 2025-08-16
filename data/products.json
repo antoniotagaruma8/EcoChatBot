@@ -1,0 +1,92 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Bamboo Kitchen Utensil Set",
+      "category": "kitchen",
+      "price": 24.99,
+      "description": "Complete set of bamboo utensils including spoons, forks, and spatulas. Naturally antimicrobial and biodegradable.",
+      "eco_features": ["100% bamboo", "biodegradable", "renewable resource", "plastic-free packaging"],
+      "sustainability_score": 95,
+      "certifications": ["FSC Certified", "BPA Free"],
+      "image": "https://via.placeholder.com/300x200/4CAF50/ffffff?text=Bamboo+Utensils"
+    },
+    {
+      "id": 2,
+      "name": "Reusable Beeswax Food Wraps",
+      "category": "kitchen",
+      "price": 18.99,
+      "description": "Set of 3 organic cotton wraps coated with beeswax for sustainable food storage.",
+      "eco_features": ["reusable", "biodegradable", "natural materials", "plastic alternative"],
+      "sustainability_score": 90,
+      "certifications": ["Organic Cotton", "Food Safe"],
+      "image": "https://via.placeholder.com/300x200/8BC34A/ffffff?text=Beeswax+Wraps"
+    },
+    {
+      "id": 3,
+      "name": "Recycled Glass Storage Jars",
+      "category": "storage",
+      "price": 32.99,
+      "description": "Set of 4 airtight storage jars made from 100% recycled glass with bamboo lids.",
+      "eco_features": ["recycled materials", "reusable", "plastic-free", "durable"],
+      "sustainability_score": 88,
+      "certifications": ["Recycled Content"],
+      "image": "https://via.placeholder.com/300x200/607D8B/ffffff?text=Glass+Jars"
+    },
+    {
+      "id": 4,
+      "name": "Organic Cotton Cleaning Cloths",
+      "category": "cleaning",
+      "price": 12.99,
+      "description": "Pack of 8 organic cotton cleaning cloths that are washable and reusable.",
+      "eco_features": ["organic cotton", "reusable", "biodegradable", "chemical-free"],
+      "sustainability_score": 92,
+      "certifications": ["GOTS Organic", "OEKO-TEX"],
+      "image": "https://via.placeholder.com/300x200/4CAF50/ffffff?text=Cotton+Cloths"
+    },
+    {
+      "id": 5,
+      "name": "Bamboo Toothbrush Set",
+      "category": "bathroom",
+      "price": 9.99,
+      "description": "Set of 4 biodegradable bamboo toothbrushes with charcoal-infused bristles.",
+      "eco_features": ["biodegradable", "renewable bamboo", "plastic-free", "BPA-free bristles"],
+      "sustainability_score": 94,
+      "certifications": ["FSC Certified Bamboo"],
+      "image": "https://via.placeholder.com/300x200/66BB6A/ffffff?text=Bamboo+Toothbrushes"
+    },
+    {
+      "id": 6,
+      "name": "Solar-Powered LED Night Light",
+      "category": "lighting",
+      "price": 19.99,
+      "description": "Energy-efficient solar-powered night light with automatic dusk-to-dawn sensor.",
+      "eco_features": ["solar powered", "energy efficient", "no batteries needed", "long lifespan"],
+      "sustainability_score": 87,
+      "certifications": ["Energy Star"],
+      "image": "https://via.placeholder.com/300x200/FFD54F/ffffff?text=Solar+Light"
+    },
+    {
+      "id": 7,
+      "name": "Stainless Steel Water Bottle",
+      "category": "drinkware",
+      "price": 24.99,
+      "description": "Insulated stainless steel water bottle keeps drinks cold for 24h or hot for 12h.",
+      "eco_features": ["reusable", "BPA-free", "recyclable", "reduces plastic waste"],
+      "sustainability_score": 93,
+      "certifications": ["Food Grade Stainless Steel"],
+      "image": "https://via.placeholder.com/300x200/42A5F5/ffffff?text=Water+Bottle"
+    },
+    {
+      "id": 8,
+      "name": "Compostable Swedish Dishcloths",
+      "category": "cleaning",
+      "price": 14.99,
+      "description": "Set of 5 compostable dishcloths that replace 15-20 rolls of paper towels.",
+      "eco_features": ["compostable", "biodegradable", "reusable", "plastic-free"],
+      "sustainability_score": 96,
+      "certifications": ["Compostable"],
+      "image": "https://via.placeholder.com/300x200/26A69A/ffffff?text=Dishcloths"
+    }
+  ]
+}
